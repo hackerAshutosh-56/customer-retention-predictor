@@ -8,12 +8,11 @@ scaler = joblib.load("scaler.pkl")
 columns = joblib.load("columns.pkl")
 
 st.set_page_config(
-    page_title="Customer Churn Prediction",
+    page_title="Customer Retention Predictor",
     page_icon="📊",
     layout="wide"
 )
-
-st.title("📈 Customer Retention Prediction System")
+st.title("📈 Customer Retention Predictor")
 st.info("""
 This application predicts whether a telecom customer is likely to churn
 based on customer demographics, services and billing information.
