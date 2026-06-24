@@ -13,7 +13,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("📊 Customer Churn Prediction System")
+st.title("📈 Customer Retention Prediction System")
 st.info("""
 This application predicts whether a telecom customer is likely to churn
 based on customer demographics, services and billing information.
